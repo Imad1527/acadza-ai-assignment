@@ -1,0 +1,362 @@
+{
+  "student_id": "STU_010",
+  "analysis": {
+    "student_id": "STU_010",
+    "average_score": 94.57142857142857,
+    "weak_chapters": [],
+    "strong_chapters": [
+      "Optics",
+      "Heat Transfer",
+      "Chemical Bonding",
+      "Organic Chemistry",
+      "Probability",
+      "Coordinate Geometry",
+      "Rotational Mechanics",
+      "Electrostatics",
+      "Physical Chemistry",
+      "Calculus"
+    ],
+    "chapter_performance": {
+      "Optics": 97.0,
+      "Heat Transfer": 97.0,
+      "Chemical Bonding": 97.0,
+      "Organic Chemistry": 97.0,
+      "Probability": 96.0,
+      "Coordinate Geometry": 98.0,
+      "Rotational Mechanics": 78.0,
+      "Electrostatics": 78.0,
+      "Physical Chemistry": 97.0,
+      "Calculus": 100.0
+    }
+  },
+  "recommendation": {
+    "student_id": "STU_010",
+    "recommendation": [
+      {
+        "step": 2,
+        "dost": "practiceAssignment",
+        "chapters": [],
+        "reason": "Practice weak chapters",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "5a3bfd9d030c411685984196"
+            },
+            "qid": "Q_CHE_0030",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "molecular_orbital",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The number of real solutions of x\u2074 - 5x\u00b2 + 4 = 0 is ___</span></h3>",
+              "solution": "<h3>x\u00b2 = 1 or x\u00b2 = 4, giving x = \u00b11, \u00b12. Answer: 4</h3>",
+              "answer": "4"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "926eff57d4585ae27cc4306d"
+            },
+            "qid": "Q_CHE_0042",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "physical_chemistry",
+            "subtopic": "chemical_equilibrium",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Identify: The pH of 0.01 M HCl solution is:</span></h3><h3>(A) 1<br />(B) 2<br />(C) 3<br />(D) 4</h3>",
+              "solution": "<h3>pH = -log[H\u207a] = -log(0.01) = 2</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "03cd10296eab17eafbe3370a"
+            },
+            "qid": "Q_PHY_0100",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "thermodynamics",
+            "subtopic": "entropy",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where A particle is projected at 30\u00b0 with velocity 20 m/s. Find the range. (g = 10 m/s\u00b2)</span></h3><h3>(A) 20\u221a3 m<br />(B) 40\u221a3 m<br />(C) 20 m<br />(D) 40 m</h3>",
+              "solution": "<h3>Range = u\u00b2sin2\u03b8/g = 400\u00d7sin60\u00b0/10 = 40\u221a3/10 = 20\u221a3 m</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "37da0583c701f4b275f2a11b",
+            "qid": "Q_CHE_0059",
+            "questionType": "mcq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "molecular_orbital",
+            "difficulty": 2,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">In a reaction, The VSEPR shape of NH\u2083 is:</span></h3><h3>(A) Tetrahedral<br />(B) Trigonal planar<br />(C) Trigonal pyramidal<br />(D) Linear</h3>",
+              "solution": "<h3>NH\u2083 has 3 bp + 1 lp = trigonal pyramidal.</h3>",
+              "answer": "A,B,D"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "4bc794e2cb0754e554fb17f7"
+            },
+            "qid": "Q_CHE_0039",
+            "questionType": "mcq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "ionic_bonding",
+            "difficulty": 4,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">Which of the following are sp\u00b2 hybridized?</span></h3><h3>(A) BF\u2083<br />(B) CH\u2084<br />(C) C\u2082H\u2084<br />(D) C\u2082H\u2082</h3>",
+              "solution": "<h3>BF\u2083 (3 bp, 0 lp) and C\u2082H\u2084 (double bond carbons) are sp\u00b2 hybridized.</h3>",
+              "answer": "A,C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "c0190490976a08431eb448b7"
+            },
+            "qid": "Q_MAT_0004",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "probability",
+            "subtopic": "binomial_distribution",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The distance between points (1,2) and (4,6) is:</span></h3><h3>(A) 5<br />(B) 7<br />(C) 25<br />(D) \u221a7</h3>",
+              "solution": "<h3>d = \u221a((4-1)\u00b2 + (6-2)\u00b2) = \u221a(9+16) = \u221a25 = 5</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "5eb129abc2d29f438ad66132",
+            "qid": "Q_MAT_0017",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "algebra",
+            "subtopic": "matrices",
+            "difficulty": null,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">If A = {1,2,3} and B = {2,3,4}, then A\u2229B is:</span></h3><h3>(A) {1,2,3,4}<br />(B) {2,3}<br />(C) {1}<br />(D) {4}</h3>",
+              "solution": "<h3>A\u2229B = {2,3}</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "876ec085d329a388ecf7aee0",
+            "qid": "Q_CHE_0047",
+            "questionType": "mcq",
+            "subject": "Chemistry",
+            "topic": "physical_chemistry",
+            "subtopic": "kinetics",
+            "difficulty": 2,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">Predict: The shape of SF\u2086 molecule is:</span></h3><h3>(A) Tetrahedral<br />(B) Square planar<br />(C) Octahedral<br />(D) Trigonal bipyramidal</h3>",
+              "solution": "<h3>SF\u2086 has 6 bond pairs and 0 lone pairs \u2014 octahedral.</h3>",
+              "answer": "C,D"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "e139096a6698ae384583036b"
+            },
+            "qid": "Q_MAT_0022",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "calculus",
+            "subtopic": "integration",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The period of sin(2x) is:</span></h3><h3>(A) \u03c0<br />(B) 2\u03c0<br />(C) \u03c0/2<br />(D) 4\u03c0</h3>",
+              "solution": "<h3>Period = 2\u03c0/2 = \u03c0</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "450c15a73f4a27ba52ae0867"
+            },
+            "qid": "Q_CHE_0007",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "hybridization",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The shape of SF\u2086 molecule is:</span></h3><h3>(A) Tetrahedral<br />(B) Square planar<br />(C) Octahedral<br />(D) Trigonal bipyramidal</h3>",
+              "solution": "<h3>SF\u2086 has 6 bond pairs and 0 lone pairs \u2014 octahedral.</h3>",
+              "answer": "C"
+            }
+          }
+        ],
+        "message": "Practice weak topics"
+      },
+      {
+        "step": 3,
+        "dost": "speedRace",
+        "reason": "Improve speed",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "bd39f917c10696489a30fd54"
+            },
+            "qid": "Q_PHY_0043",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "moment_of_inertia",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A body cools from 80\u00b0C to 60\u00b0C in 5 min. By Newton's law, it cools to ~48\u00b0C in next 5 min if surrounding is at 20\u00b0C. The average temperature used is:</span></h3><h3>(A) 70\u00b0C and 54\u00b0C<br />(B) 80\u00b0C and 60\u00b0C<br />(C) 60\u00b0C and 48\u00b0C<br />(D) 50\u00b0C and 40\u00b0C</h3>",
+              "solution": "<h3>Newton's law: dT/dt \u221d (T_avg - T_surr). First interval avg = 70, second = ~54.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "791e8b2e376bd54661b85a99"
+            },
+            "qid": "Q_PHY_0089",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where The energy of a photon of frequency \u03bd is:</span></h3><h3>(A) h\u03bd<br />(B) h/\u03bd<br />(C) h\u03bd\u00b2<br />(D) h\u00b2\u03bd</h3>",
+              "solution": "<h3>E = h\u03bd (Planck's relation).</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "a4e2fe981b29ee11b922ce1e"
+            },
+            "qid": "Q_PHY_0046",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "torque",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A body of mass 2 kg has KE of 25 J. Its speed in m/s is ___</span></h3>",
+              "solution": "<h3>KE = \u00bdmv\u00b2. 25 = \u00bd\u00d72\u00d7v\u00b2. v = 5 m/s</h3>",
+              "answer": "5"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "099f4efbacea67c7d1afcc4f"
+            },
+            "qid": "Q_PHY_0030",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The SI unit of magnetic flux is:</span></h3><h3>(A) Tesla<br />(B) Weber<br />(C) Henry<br />(D) Gauss</h3>",
+              "solution": "<h3>Magnetic flux \u03a6 is measured in Weber (Wb).</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "e2a8a3c0ed16bfe16849ef30",
+            "qid": "Q_PHY_0028",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "reflection",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The critical angle for total internal reflection depends on:</span></h3><h3>(A) Angle of incidence<br />(B) Refractive index<br />(C) Wavelength only<br />(D) Intensity</h3>",
+              "solution": "<h3>sin(c) = 1/\u03bc. Critical angle depends on refractive index.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "931a4c4555e1db7e9e779f6b",
+            "qid": "Q_PHY_0049",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "newtons_laws",
+            "difficulty": 2,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The total number of fundamental forces in nature is ___</span></h3>",
+              "solution": "<h3>Gravitational, electromagnetic, strong nuclear, weak nuclear = 4</h3>",
+              "answer": "4"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "2b73a41ba5ef542e196161a9"
+            },
+            "qid": "Q_PHY_0053",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___</span></h3>",
+              "solution": "<h3>E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "96daeee6f529a279764017f2"
+            },
+            "qid": "Q_PHY_0015",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Young's double slit experiment: if slit separation is halved, fringe width:</span></h3><h3>(A) Doubles<br />(B) Halves<br />(C) Remains same<br />(D) Quadruples</h3>",
+              "solution": "<h3>\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "e01fcd3fe22a4248ac9ed336",
+            "qid": "Q_PHY_0039",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of the expression 3\u00b2 + 4\u00b2 is ___</span></h3>",
+              "solution": "<h3>Answer: 25</h3>",
+              "answer": "25"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "6e8b5359309cc6273931bdb2"
+            },
+            "qid": "Q_PHY_0020",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The work done by centripetal force on a body moving in a circle is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Depends on speed</h3>",
+              "solution": "<h3>Centripetal force is perpendicular to velocity, so W = 0.</h3>",
+              "answer": "C"
+            }
+          }
+        ],
+        "message": "Improve solving speed"
+      }
+    ]
+  }
+}

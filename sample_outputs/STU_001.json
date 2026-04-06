@@ -1,0 +1,364 @@
+{
+  "student_id": "STU_001",
+  "analysis": {
+    "student_id": "STU_001",
+    "average_score": 36.833333333333336,
+    "weak_chapters": [
+      "Thermodynamics",
+      "Kinematics"
+    ],
+    "strong_chapters": [],
+    "chapter_performance": {
+      "Thermodynamics": 25.0,
+      "Electrostatics": 44.0,
+      "Kinematics": 28.0,
+      "Optics": 48.0,
+      "Organic Chemistry": 49.0,
+      "Chemical Bonding": 49.0,
+      "Laws of Motion": 49.0
+    }
+  },
+  "recommendation": {
+    "student_id": "STU_001",
+    "recommendation": [
+      {
+        "step": 1,
+        "dost": "revision",
+        "chapters": [
+          "Thermodynamics",
+          "Kinematics"
+        ],
+        "reason": "Weak chapters need revision first",
+        "message": "Let's revise weak areas first"
+      },
+      {
+        "step": 2,
+        "dost": "practiceAssignment",
+        "chapters": [
+          "Thermodynamics",
+          "Kinematics"
+        ],
+        "reason": "Practice weak chapters",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "c62af5f391c21abdd370c191"
+            },
+            "qid": "Q_MAT_0005",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "coordinate_geometry",
+            "subtopic": "straight_lines",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">If P(A) = 0.3 and P(B) = 0.4, and A,B are independent, then P(A\u2229B) is:</span></h3><h3>(A) 0.7<br />(B) 0.12<br />(C) 0.1<br />(D) 0.70</h3>",
+              "solution": "<h3>P(A\u2229B) = P(A)\u00d7P(B) = 0.3\u00d70.4 = 0.12</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "b9951981f51909f242884888"
+            },
+            "qid": "Q_MAT_0030",
+            "questionType": "mcq",
+            "subject": "Mathematics",
+            "topic": "coordinate_geometry",
+            "subtopic": "parabola",
+            "difficulty": 3,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">Which of the following functions are continuous at x = 0?</span></h3><h3>(A) sin(x)/x (defined as 1 at 0)<br />(B) |x|<br />(C) 1/x<br />(D) e\u02e3</h3>",
+              "solution": "<h3>sin(x)/x (with f(0)=1), |x|, and e\u02e3 are continuous at 0. 1/x is not defined at 0.</h3>",
+              "answer": "A,B,D"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "9bd07633b7e681634ff5511b"
+            },
+            "qid": "Q_MAT_0040",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "probability",
+            "subtopic": "conditional_probability",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">If f(x) = e\u02e3, then f'(x) is:</span></h3><h3>(A) e\u02e3<br />(B) xe\u02e3\u207b\u00b9<br />(C) 1/e\u02e3<br />(D) ln(x)</h3>",
+              "solution": "<h3>d/dx(e\u02e3) = e\u02e3</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "97b7684319e1b429ad564b85",
+            "qid": "Q_PHY_0034",
+            "questionType": "mcq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "1d_kinematics",
+            "difficulty": 3,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">Induced EMF in a coil is proportional to:</span></h3><h3>(A) Magnetic flux<br />(B) Rate of change of flux<br />(C) Current<br />(D) Resistance</h3>",
+              "solution": "<h3>By Faraday's law, EMF = -d\u03a6/dt. Proportional to rate of change of flux.</h3>",
+              "answer": "A,B"
+            }
+          },
+          {
+            "_id": "17490a39ef0a6668f40c1851",
+            "qid": "Q_MAT_0008",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "calculus",
+            "subtopic": "limits",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The number of terms in the expansion of (a+b)\u2078 is:</span></h3><h3>(A) 8<br />(B) 9<br />(C) 7<br />(D) 16</h3>",
+              "solution": "<h3>(a+b)^n has n+1 terms. So 8+1 = 9.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "cdfc016b0a60077b943c9521"
+            },
+            "qid": "Q_CHE_0020",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "physical_chemistry",
+            "subtopic": "solutions",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The hybridization of carbon in diamond is:</span></h3><h3>(A) sp<br />(B) sp\u00b2<br />(C) sp\u00b3<br />(D) sp\u00b3d</h3>",
+              "solution": "<h3>Each carbon in diamond forms 4 sigma bonds \u2014 sp\u00b3.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "2b73a41ba5ef542e196161a9"
+            },
+            "qid": "Q_PHY_0053",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___</span></h3>",
+              "solution": "<h3>E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "99ed5ebe1bd812cb504e1427"
+            },
+            "qid": "Q_PHY_0055",
+            "questionType": "mcq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 3,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">For a body in simple harmonic motion, which statements are correct?</span></h3><h3>(A) Velocity is maximum at mean position<br />(B) Acceleration is maximum at extreme position<br />(C) KE is maximum at extreme position<br />(D) Total energy is constant</h3>",
+              "solution": "<h3>In SHM: v is max at mean, a is max at extreme, KE is max at mean (not extreme), total energy is constant.</h3>",
+              "answer": "A,B,D"
+            }
+          },
+          {
+            "_id": "99b364f73bb387d080589ab0",
+            "qid": "Q_PHY_0041",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "electrostatics",
+            "subtopic": "coulombs_law",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">An object is placed at the center of curvature of a concave mirror. Image is at:</span></h3><h3>(A) Focus<br />(B) Centre of curvature<br />(C) Infinity<br />(D) Between F and C</h3>",
+              "solution": "<h3>Object at C gives image at C, same size, real and inverted.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "70b2f4fb5cff45671d08d766"
+            },
+            "qid": "Q_MAT_0012",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "algebra",
+            "subtopic": "sequences_series",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The area under curve y = x from x = 0 to x = 4 is:</span></h3><h3>(A) 4<br />(B) 8<br />(C) 16<br />(D) 2</h3>",
+              "solution": "<h3>\u222b\u2080\u2074 x dx = [x\u00b2/2]\u2080\u2074 = 8</h3>",
+              "answer": "B"
+            }
+          }
+        ],
+        "message": "Practice weak topics"
+      },
+      {
+        "step": 3,
+        "dost": "speedRace",
+        "reason": "Improve speed",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "2b73a41ba5ef542e196161a9"
+            },
+            "qid": "Q_PHY_0053",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___</span></h3>",
+              "solution": "<h3>E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "96daeee6f529a279764017f2"
+            },
+            "qid": "Q_PHY_0015",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Young's double slit experiment: if slit separation is halved, fringe width:</span></h3><h3>(A) Doubles<br />(B) Halves<br />(C) Remains same<br />(D) Quadruples</h3>",
+              "solution": "<h3>\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "a4e2fe981b29ee11b922ce1e"
+            },
+            "qid": "Q_PHY_0046",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "torque",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A body of mass 2 kg has KE of 25 J. Its speed in m/s is ___</span></h3>",
+              "solution": "<h3>KE = \u00bdmv\u00b2. 25 = \u00bd\u00d72\u00d7v\u00b2. v = 5 m/s</h3>",
+              "answer": "5"
+            }
+          },
+          {
+            "_id": "e2a8a3c0ed16bfe16849ef30",
+            "qid": "Q_PHY_0028",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "reflection",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The critical angle for total internal reflection depends on:</span></h3><h3>(A) Angle of incidence<br />(B) Refractive index<br />(C) Wavelength only<br />(D) Intensity</h3>",
+              "solution": "<h3>sin(c) = 1/\u03bc. Critical angle depends on refractive index.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "931a4c4555e1db7e9e779f6b",
+            "qid": "Q_PHY_0049",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "newtons_laws",
+            "difficulty": 2,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The total number of fundamental forces in nature is ___</span></h3>",
+              "solution": "<h3>Gravitational, electromagnetic, strong nuclear, weak nuclear = 4</h3>",
+              "answer": "4"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "6e8b5359309cc6273931bdb2"
+            },
+            "qid": "Q_PHY_0020",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The work done by centripetal force on a body moving in a circle is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Depends on speed</h3>",
+              "solution": "<h3>Centripetal force is perpendicular to velocity, so W = 0.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bd39f917c10696489a30fd54"
+            },
+            "qid": "Q_PHY_0043",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "moment_of_inertia",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A body cools from 80\u00b0C to 60\u00b0C in 5 min. By Newton's law, it cools to ~48\u00b0C in next 5 min if surrounding is at 20\u00b0C. The average temperature used is:</span></h3><h3>(A) 70\u00b0C and 54\u00b0C<br />(B) 80\u00b0C and 60\u00b0C<br />(C) 60\u00b0C and 48\u00b0C<br />(D) 50\u00b0C and 40\u00b0C</h3>",
+              "solution": "<h3>Newton's law: dT/dt \u221d (T_avg - T_surr). First interval avg = 70, second = ~54.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "099f4efbacea67c7d1afcc4f"
+            },
+            "qid": "Q_PHY_0030",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The SI unit of magnetic flux is:</span></h3><h3>(A) Tesla<br />(B) Weber<br />(C) Henry<br />(D) Gauss</h3>",
+              "solution": "<h3>Magnetic flux \u03a6 is measured in Weber (Wb).</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "e01fcd3fe22a4248ac9ed336",
+            "qid": "Q_PHY_0039",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of the expression 3\u00b2 + 4\u00b2 is ___</span></h3>",
+              "solution": "<h3>Answer: 25</h3>",
+              "answer": "25"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "791e8b2e376bd54661b85a99"
+            },
+            "qid": "Q_PHY_0089",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where The energy of a photon of frequency \u03bd is:</span></h3><h3>(A) h\u03bd<br />(B) h/\u03bd<br />(C) h\u03bd\u00b2<br />(D) h\u00b2\u03bd</h3>",
+              "solution": "<h3>E = h\u03bd (Planck's relation).</h3>",
+              "answer": "A"
+            }
+          }
+        ],
+        "message": "Improve solving speed"
+      }
+    ]
+  }
+}

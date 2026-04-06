@@ -1,0 +1,375 @@
+{
+  "student_id": "STU_005",
+  "analysis": {
+    "student_id": "STU_005",
+    "average_score": 32.166666666666664,
+    "weak_chapters": [
+      "Kinematics",
+      "Algebra",
+      "Rotational Mechanics",
+      "Organic Chemistry",
+      "Chemical Bonding",
+      "Probability"
+    ],
+    "strong_chapters": [
+      "Heat Transfer"
+    ],
+    "chapter_performance": {
+      "Kinematics": 34.333333333333336,
+      "Heat Transfer": 63.0,
+      "Algebra": 31.0,
+      "Calculus": 58.0,
+      "Rotational Mechanics": 20.0,
+      "Organic Chemistry": 28.0,
+      "Chemical Bonding": 28.0,
+      "Probability": 4.0
+    }
+  },
+  "recommendation": {
+    "student_id": "STU_005",
+    "recommendation": [
+      {
+        "step": 1,
+        "dost": "revision",
+        "chapters": [
+          "Kinematics",
+          "Algebra",
+          "Rotational Mechanics",
+          "Organic Chemistry",
+          "Chemical Bonding",
+          "Probability"
+        ],
+        "reason": "Weak chapters need revision first",
+        "message": "Let's revise weak areas first"
+      },
+      {
+        "step": 2,
+        "dost": "practiceAssignment",
+        "chapters": [
+          "Kinematics",
+          "Algebra"
+        ],
+        "reason": "Practice weak chapters",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "af9f0ba3d90f871f5c471360"
+            },
+            "qid": "Q_PHY_0063",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "convection",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where A convex lens of focal length 20 cm forms an image at 60 cm. Object distance is:</span></h3><h3>(A) 30 cm<br />(B) 15 cm<br />(C) 40 cm<br />(D) 20 cm</h3>",
+              "solution": "<h3>1/v - 1/u = 1/f. 1/60 - 1/u = 1/20. 1/u = 1/60 - 1/20 = -2/60. u = -30 cm.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bf72e9bd849004b9f0ff90d9"
+            },
+            "qid": "Q_CHE_0055",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "hybridization",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Predict: Enthalpy of an exothermic reaction is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Cannot be determined</h3>",
+              "solution": "<h3>Exothermic reactions release heat, so \u0394H < 0.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "1ced5dfcbc3f75e2190a832a",
+            "qid": "Q_CHE_0008",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "vsepr",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">In an electrochemical cell, oxidation occurs at the:</span></h3><h3>(A) Cathode<br />(B) Anode<br />(C) Both<br />(D) Neither</h3>",
+              "solution": "<h3>Oxidation occurs at the anode (AN OX \u2014 anode oxidation).</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "582b82b51c97d2306f247e00",
+            "qid": "Q_PHY_0092",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "pseudo_forces",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Consider: If frequency of a wave is doubled, its wavelength (speed constant):</span></h3><h3>(A) Doubles<br />(B) Halves<br />(C) Unchanged<br />(D) Quadruples</h3>",
+              "solution": "<h3>v = f\u03bb. If f \u2192 2f and v constant, \u03bb \u2192 \u03bb/2.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "a11f5125227c3712da86a78c"
+            },
+            "qid": "Q_PHY_0009",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "projectile_motion",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A Carnot engine operates between 300 K and 600 K. Its efficiency is:</span></h3><h3>(A) 100%<br />(B) 50%<br />(C) 25%<br />(D) 75%</h3>",
+              "solution": "<h3>\u03b7 = 1 - T_cold/T_hot = 1 - 300/600 = 0.5 = 50%</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "2545a102186d0f99f7c9e215"
+            },
+            "qid": "Q_PHY_0059",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "electrostatics",
+            "subtopic": "electric_potential",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where A car starts from rest and accelerates uniformly at 4 m/s\u00b2. Distance covered in 5 s is:</span></h3><h3>(A) 50 m<br />(B) 100 m<br />(C) 20 m<br />(D) 25 m</h3>",
+              "solution": "<h3>s = \u00bdat\u00b2 = \u00bd\u00d74\u00d725 = 50 m</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "5e7143c50f200529df4648ed",
+            "qid": "Q_MAT_0039",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "algebra",
+            "subtopic": "matrices",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Evaluate: The number of terms in the expansion of (a+b)\u2078 is:</span></h3><h3>(A) 8<br />(B) 9<br />(C) 7<br />(D) 16</h3>",
+              "solution": "<h3>(a+b)^n has n+1 terms. So 8+1 = 9.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "cf84d09eca13bd8a8838ce76"
+            },
+            "qid": "Q_MAT_0032",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "algebra",
+            "subtopic": "complex_numbers",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Determine: The derivative of x\u00b3 + 2x is:</span></h3><h3>(A) 3x\u00b2 + 2<br />(B) x\u00b2 + 2<br />(C) 3x\u00b2 + 2x<br />(D) 3x + 2</h3>",
+              "solution": "<h3>d/dx(x\u00b3 + 2x) = 3x\u00b2 + 2</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "77432d1026706d7e805da846"
+            },
+            "qid": "Q_PHY_0001",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A particle is projected at 30\u00b0 with velocity 20 m/s. Find the range. (g = 10 m/s\u00b2)</span></h3><h3>(A) 20\u221a3 m<br />(B) 40\u221a3 m<br />(C) 20 m<br />(D) 40 m</h3>",
+              "solution": "<h3>Range = u\u00b2sin2\u03b8/g = 400\u00d7sin60\u00b0/10 = 40\u221a3/10 = 20\u221a3 m</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "4f309ffea518f32cf2144927"
+            },
+            "qid": "Q_PHY_0024",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 3,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">If 2x + 3 = 11, then x = ___</span></h3>",
+              "solution": "<h3>Answer: 4</h3>",
+              "answer": "4"
+            }
+          }
+        ],
+        "message": "Practice weak topics"
+      },
+      {
+        "step": 3,
+        "dost": "speedRace",
+        "reason": "Improve speed",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "6e8b5359309cc6273931bdb2"
+            },
+            "qid": "Q_PHY_0020",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The work done by centripetal force on a body moving in a circle is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Depends on speed</h3>",
+              "solution": "<h3>Centripetal force is perpendicular to velocity, so W = 0.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bd39f917c10696489a30fd54"
+            },
+            "qid": "Q_PHY_0043",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "moment_of_inertia",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A body cools from 80\u00b0C to 60\u00b0C in 5 min. By Newton's law, it cools to ~48\u00b0C in next 5 min if surrounding is at 20\u00b0C. The average temperature used is:</span></h3><h3>(A) 70\u00b0C and 54\u00b0C<br />(B) 80\u00b0C and 60\u00b0C<br />(C) 60\u00b0C and 48\u00b0C<br />(D) 50\u00b0C and 40\u00b0C</h3>",
+              "solution": "<h3>Newton's law: dT/dt \u221d (T_avg - T_surr). First interval avg = 70, second = ~54.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "e2a8a3c0ed16bfe16849ef30",
+            "qid": "Q_PHY_0028",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "reflection",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The critical angle for total internal reflection depends on:</span></h3><h3>(A) Angle of incidence<br />(B) Refractive index<br />(C) Wavelength only<br />(D) Intensity</h3>",
+              "solution": "<h3>sin(c) = 1/\u03bc. Critical angle depends on refractive index.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "a4e2fe981b29ee11b922ce1e"
+            },
+            "qid": "Q_PHY_0046",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "torque",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A body of mass 2 kg has KE of 25 J. Its speed in m/s is ___</span></h3>",
+              "solution": "<h3>KE = \u00bdmv\u00b2. 25 = \u00bd\u00d72\u00d7v\u00b2. v = 5 m/s</h3>",
+              "answer": "5"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "96daeee6f529a279764017f2"
+            },
+            "qid": "Q_PHY_0015",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Young's double slit experiment: if slit separation is halved, fringe width:</span></h3><h3>(A) Doubles<br />(B) Halves<br />(C) Remains same<br />(D) Quadruples</h3>",
+              "solution": "<h3>\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "e01fcd3fe22a4248ac9ed336",
+            "qid": "Q_PHY_0039",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of the expression 3\u00b2 + 4\u00b2 is ___</span></h3>",
+              "solution": "<h3>Answer: 25</h3>",
+              "answer": "25"
+            }
+          },
+          {
+            "_id": "931a4c4555e1db7e9e779f6b",
+            "qid": "Q_PHY_0049",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "newtons_laws",
+            "difficulty": 2,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The total number of fundamental forces in nature is ___</span></h3>",
+              "solution": "<h3>Gravitational, electromagnetic, strong nuclear, weak nuclear = 4</h3>",
+              "answer": "4"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "791e8b2e376bd54661b85a99"
+            },
+            "qid": "Q_PHY_0089",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where The energy of a photon of frequency \u03bd is:</span></h3><h3>(A) h\u03bd<br />(B) h/\u03bd<br />(C) h\u03bd\u00b2<br />(D) h\u00b2\u03bd</h3>",
+              "solution": "<h3>E = h\u03bd (Planck's relation).</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "2b73a41ba5ef542e196161a9"
+            },
+            "qid": "Q_PHY_0053",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___</span></h3>",
+              "solution": "<h3>E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "099f4efbacea67c7d1afcc4f"
+            },
+            "qid": "Q_PHY_0030",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The SI unit of magnetic flux is:</span></h3><h3>(A) Tesla<br />(B) Weber<br />(C) Henry<br />(D) Gauss</h3>",
+              "solution": "<h3>Magnetic flux \u03a6 is measured in Weber (Wb).</h3>",
+              "answer": "B"
+            }
+          }
+        ],
+        "message": "Improve solving speed"
+      }
+    ]
+  }
+}

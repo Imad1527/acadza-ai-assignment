@@ -1,0 +1,373 @@
+{
+  "student_id": "STU_004",
+  "analysis": {
+    "student_id": "STU_004",
+    "average_score": 49.142857142857146,
+    "weak_chapters": [
+      "Electrostatics",
+      "Algebra"
+    ],
+    "strong_chapters": [
+      "Coordinate Geometry",
+      "Optics"
+    ],
+    "chapter_performance": {
+      "Electrostatics": 33.5,
+      "Heat Transfer": 47.5,
+      "Laws of Motion": 47.5,
+      "Organic Chemistry": 50.5,
+      "Physical Chemistry": 50.5,
+      "Chemical Bonding": 50.5,
+      "Probability": 50.0,
+      "Algebra": 38.0,
+      "Calculus": 50.0,
+      "Thermodynamics": 48.0,
+      "Kinematics": 48.0,
+      "Coordinate Geometry": 62.0,
+      "Optics": 76.0
+    }
+  },
+  "recommendation": {
+    "student_id": "STU_004",
+    "recommendation": [
+      {
+        "step": 1,
+        "dost": "revision",
+        "chapters": [
+          "Electrostatics",
+          "Algebra"
+        ],
+        "reason": "Weak chapters need revision first",
+        "message": "Let's revise weak areas first"
+      },
+      {
+        "step": 2,
+        "dost": "practiceAssignment",
+        "chapters": [
+          "Electrostatics",
+          "Algebra"
+        ],
+        "reason": "Practice weak chapters",
+        "questions": [
+          {
+            "_id": "d1446ade4a52fa5a10e8655f",
+            "qid": "Q_MAT_0014",
+            "questionType": "scq",
+            "subject": "Mathematics",
+            "topic": "coordinate_geometry",
+            "subtopic": "straight_lines",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">If z = 3 + 4i, then |z| is:</span></h3><h3>(A) 7<br />(B) 5<br />(C) 1<br />(D) 25</h3>",
+              "solution": "<h3>|z| = \u221a(9+16) = \u221a25 = 5</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "511210d472406eb1ff00d008"
+            },
+            "qid": "Q_PHY_0076",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "electrostatics",
+            "subtopic": "capacitance",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">In an experiment, The work done by centripetal force on a body moving in a circle is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Depends on speed</h3>",
+              "solution": "<h3>Centripetal force is perpendicular to velocity, so W = 0.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": "fa6bad17408d946a7c7fa8ff",
+            "qid": "Q_PHY_0075",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where A simple pendulum has time period T. If its length is quadrupled, new time period is:</span></h3><h3>(A) T<br />(B) 2T<br />(C) 4T<br />(D) T/2</h3>",
+              "solution": "<h3>T = 2\u03c0\u221a(l/g). If l \u2192 4l, T \u2192 2T.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "e01fcd3fe22a4248ac9ed336",
+            "qid": "Q_PHY_0039",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of the expression 3\u00b2 + 4\u00b2 is ___</span></h3>",
+              "solution": "<h3>Answer: 25</h3>",
+              "answer": "25"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "575ec87a171ac826a6fce484"
+            },
+            "qid": "Q_PHY_0003",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "thermodynamics",
+            "subtopic": "first_law",
+            "difficulty": 3,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The number of edges in a cube is ___</span></h3>",
+              "solution": "<h3>Answer: 12</h3>",
+              "answer": "12"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "e5901a19bbd47d5552c7f47e"
+            },
+            "qid": "Q_PHY_0032",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "reflection",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The focal length of a plane mirror is:</span></h3><h3>(A) 0<br />(B) \u221e<br />(C) 1 m<br />(D) -1 m</h3>",
+              "solution": "<h3>A plane mirror has R = \u221e, so f = R/2 = \u221e.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "4105ff52fa7a817cc72eee2f"
+            },
+            "qid": "Q_CHE_0026",
+            "questionType": "mcq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "ionic_bonding",
+            "difficulty": 2,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">The normality of 1M H\u2082SO\u2084 is:</span></h3><h3>(A) 1 N<br />(B) 2 N<br />(C) 0.5 N<br />(D) 4 N</h3>",
+              "solution": "<h3>N = M \u00d7 basicity = 1 \u00d7 2 = 2 N</h3>",
+              "answer": null
+            }
+          },
+          {
+            "_id": {
+              "$oid": "68f812d810a485ed03241b4d"
+            },
+            "qid": "Q_PHY_0011",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "pseudo_forces",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The potential energy of a spring stretched by x is:</span></h3><h3>(A) kx<br />(B) kx\u00b2<br />(C) \u00bdkx\u00b2<br />(D) 2kx\u00b2</h3>",
+              "solution": "<h3>PE = \u00bdkx\u00b2 for a spring.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "53964b50af03b971722f244f"
+            },
+            "qid": "Q_PHY_0005",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "electrostatics",
+            "subtopic": "electric_potential",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">An ideal gas undergoes isothermal expansion. Its internal energy:</span></h3><h3>(A) Increases<br />(B) Decreases<br />(C) Remains constant<br />(D) First increases then decreases</h3>",
+              "solution": "<h3>For an ideal gas, internal energy depends only on temperature. In isothermal process, T is constant so \u0394U = 0.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "f78db11fb3f248e227f291a0"
+            },
+            "qid": "Q_MAT_0029",
+            "questionType": "integerQuestion",
+            "subject": "Mathematics",
+            "topic": "probability",
+            "subtopic": "conditional_probability",
+            "difficulty": 2,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The sum of first 10 natural numbers is ___</span></h3>",
+              "solution": "<h3>n(n+1)/2 = 10\u00d711/2 = 55</h3>",
+              "answer": "55"
+            }
+          }
+        ],
+        "message": "Practice weak topics"
+      },
+      {
+        "step": 3,
+        "dost": "speedRace",
+        "reason": "Improve speed",
+        "questions": [
+          {
+            "_id": {
+              "$oid": "099f4efbacea67c7d1afcc4f"
+            },
+            "qid": "Q_PHY_0030",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The SI unit of magnetic flux is:</span></h3><h3>(A) Tesla<br />(B) Weber<br />(C) Henry<br />(D) Gauss</h3>",
+              "solution": "<h3>Magnetic flux \u03a6 is measured in Weber (Wb).</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bd39f917c10696489a30fd54"
+            },
+            "qid": "Q_PHY_0043",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "moment_of_inertia",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A body cools from 80\u00b0C to 60\u00b0C in 5 min. By Newton's law, it cools to ~48\u00b0C in next 5 min if surrounding is at 20\u00b0C. The average temperature used is:</span></h3><h3>(A) 70\u00b0C and 54\u00b0C<br />(B) 80\u00b0C and 60\u00b0C<br />(C) 60\u00b0C and 48\u00b0C<br />(D) 50\u00b0C and 40\u00b0C</h3>",
+              "solution": "<h3>Newton's law: dT/dt \u221d (T_avg - T_surr). First interval avg = 70, second = ~54.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "2b73a41ba5ef542e196161a9"
+            },
+            "qid": "Q_PHY_0053",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___</span></h3>",
+              "solution": "<h3>E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": "931a4c4555e1db7e9e779f6b",
+            "qid": "Q_PHY_0049",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "newtons_laws",
+            "difficulty": 2,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The total number of fundamental forces in nature is ___</span></h3>",
+              "solution": "<h3>Gravitational, electromagnetic, strong nuclear, weak nuclear = 4</h3>",
+              "answer": "4"
+            }
+          },
+          {
+            "_id": "e01fcd3fe22a4248ac9ed336",
+            "qid": "Q_PHY_0039",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of the expression 3\u00b2 + 4\u00b2 is ___</span></h3>",
+              "solution": "<h3>Answer: 25</h3>",
+              "answer": "25"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "96daeee6f529a279764017f2"
+            },
+            "qid": "Q_PHY_0015",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Young's double slit experiment: if slit separation is halved, fringe width:</span></h3><h3>(A) Doubles<br />(B) Halves<br />(C) Remains same<br />(D) Quadruples</h3>",
+              "solution": "<h3>\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "6e8b5359309cc6273931bdb2"
+            },
+            "qid": "Q_PHY_0020",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The work done by centripetal force on a body moving in a circle is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Depends on speed</h3>",
+              "solution": "<h3>Centripetal force is perpendicular to velocity, so W = 0.</h3>",
+              "answer": "C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "a4e2fe981b29ee11b922ce1e"
+            },
+            "qid": "Q_PHY_0046",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "torque",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A body of mass 2 kg has KE of 25 J. Its speed in m/s is ___</span></h3>",
+              "solution": "<h3>KE = \u00bdmv\u00b2. 25 = \u00bd\u00d72\u00d7v\u00b2. v = 5 m/s</h3>",
+              "answer": "5"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "791e8b2e376bd54661b85a99"
+            },
+            "qid": "Q_PHY_0089",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where The energy of a photon of frequency \u03bd is:</span></h3><h3>(A) h\u03bd<br />(B) h/\u03bd<br />(C) h\u03bd\u00b2<br />(D) h\u00b2\u03bd</h3>",
+              "solution": "<h3>E = h\u03bd (Planck's relation).</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "e2a8a3c0ed16bfe16849ef30",
+            "qid": "Q_PHY_0028",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "reflection",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The critical angle for total internal reflection depends on:</span></h3><h3>(A) Angle of incidence<br />(B) Refractive index<br />(C) Wavelength only<br />(D) Intensity</h3>",
+              "solution": "<h3>sin(c) = 1/\u03bc. Critical angle depends on refractive index.</h3>",
+              "answer": "B"
+            }
+          }
+        ],
+        "message": "Improve solving speed"
+      }
+    ]
+  }
+}

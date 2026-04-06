@@ -1,0 +1,374 @@
+{
+  "student_id": "STU_008",
+  "analysis": {
+    "student_id": "STU_008",
+    "average_score": 41.625,
+    "weak_chapters": [
+      "Rotational Mechanics",
+      "Laws of Motion",
+      "Chemical Bonding",
+      "Electrostatics"
+    ],
+    "strong_chapters": [
+      "Heat Transfer",
+      "Organic Chemistry"
+    ],
+    "chapter_performance": {
+      "Rotational Mechanics": 39.5,
+      "Heat Transfer": 68.0,
+      "Laws of Motion": 24.0,
+      "Thermodynamics": 46.0,
+      "Organic Chemistry": 72.0,
+      "Physical Chemistry": 41.0,
+      "Chemical Bonding": 10.0,
+      "Coordinate Geometry": 40.0,
+      "Algebra": 40.0,
+      "Electrostatics": 39.5
+    }
+  },
+  "recommendation": {
+    "student_id": "STU_008",
+    "recommendation": [
+      {
+        "step": 1,
+        "dost": "revision",
+        "chapters": [
+          "Rotational Mechanics",
+          "Laws of Motion",
+          "Chemical Bonding",
+          "Electrostatics"
+        ],
+        "reason": "Weak chapters need revision first",
+        "message": "Let's revise weak areas first"
+      },
+      {
+        "step": 2,
+        "dost": "practiceAssignment",
+        "chapters": [
+          "Rotational Mechanics",
+          "Laws of Motion"
+        ],
+        "reason": "Practice weak chapters",
+        "questions": [
+          {
+            "_id": "8b4afeeb9f35284682200c61",
+            "qid": "Q_CHE_0038",
+            "questionType": "integerQuestion",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "ionic_bonding",
+            "difficulty": 4,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The mass number of an element with 6 protons and 6 neutrons is ___</span></h3>",
+              "solution": "<h3>Mass number = protons + neutrons = 6 + 6 = 12</h3>",
+              "answer": "12"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "4105ff52fa7a817cc72eee2f"
+            },
+            "qid": "Q_CHE_0026",
+            "questionType": "mcq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "ionic_bonding",
+            "difficulty": 2,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">The normality of 1M H\u2082SO\u2084 is:</span></h3><h3>(A) 1 N<br />(B) 2 N<br />(C) 0.5 N<br />(D) 4 N</h3>",
+              "solution": "<h3>N = M \u00d7 basicity = 1 \u00d7 2 = 2 N</h3>",
+              "answer": null
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bd49440204fd424ded5edecb"
+            },
+            "qid": "Q_MAT_0028",
+            "questionType": "integerQuestion",
+            "subject": "Mathematics",
+            "topic": "algebra",
+            "subtopic": "complex_numbers",
+            "difficulty": 3,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of 5P2 is ___</span></h3>",
+              "solution": "<h3>5P2 = 5!/(5-2)! = 5\u00d74 = 20</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": "7e536ca15c024fd2287b21cc",
+            "qid": "Q_CHE_0045",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "vsepr",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Identify: The order of reaction A \u2192 B is determined by:</span></h3><h3>(A) Stoichiometry<br />(B) Molecularity<br />(C) Experiment<br />(D) Temperature</h3>",
+              "solution": "<h3>Order of reaction is always determined experimentally.</h3>",
+              "answer": null
+            }
+          },
+          {
+            "_id": {
+              "$oid": "03cd10296eab17eafbe3370a"
+            },
+            "qid": "Q_PHY_0100",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "thermodynamics",
+            "subtopic": "entropy",
+            "difficulty": 4,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where A particle is projected at 30\u00b0 with velocity 20 m/s. Find the range. (g = 10 m/s\u00b2)</span></h3><h3>(A) 20\u221a3 m<br />(B) 40\u221a3 m<br />(C) 20 m<br />(D) 40 m</h3>",
+              "solution": "<h3>Range = u\u00b2sin2\u03b8/g = 400\u00d7sin60\u00b0/10 = 40\u221a3/10 = 20\u221a3 m</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bf3eea29130a35755ade7c55"
+            },
+            "qid": "Q_PHY_0056",
+            "questionType": "mcq",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "moment_of_inertia",
+            "difficulty": 2,
+            "mcq": {
+              "question": "<h3><span style=\"color:#000000\">Which of the following quantities are vectors?</span></h3><h3>(A) Displacement<br />(B) Speed<br />(C) Torque<br />(D) Temperature</h3>",
+              "solution": "<h3>Displacement and torque are vectors. Speed and temperature are scalars.</h3>",
+              "answer": "A,C"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "53dfe5cb04ff3de128a07a3d"
+            },
+            "qid": "Q_CHE_0025",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "chemical_bonding",
+            "subtopic": "vsepr",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Electronegativity increases:</span></h3><h3>(A) Down a group<br />(B) Left to right in a period<br />(C) With atomic size<br />(D) With metallic character</h3>",
+              "solution": "<h3>Electronegativity increases left to right across a period.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "c7e8a908b713e95c939b774f",
+            "qid": "Q_PHY_0068",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">In an experiment, A current-carrying circular loop behaves as a:</span></h3><h3>(A) Magnetic monopole<br />(B) Magnetic dipole<br />(C) Electric dipole<br />(D) Electric monopole</h3>",
+              "solution": "<h3>A current loop has a north and south pole \u2014 it is a magnetic dipole.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "ebf6740d07b0a0c9367df148"
+            },
+            "qid": "Q_PHY_0099",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "thermodynamics",
+            "subtopic": "second_law",
+            "difficulty": 5,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">In an experiment, A body cools from 80\u00b0C to 60\u00b0C in 5 min. By Newton's law, it cools to ~48\u00b0C in next 5 min if surrounding is at 20\u00b0C. The average temperature used is:</span></h3><h3>(A) 70\u00b0C and 54\u00b0C<br />(B) 80\u00b0C and 60\u00b0C<br />(C) 60\u00b0C and 48\u00b0C<br />(D) 50\u00b0C and 40\u00b0C</h3>",
+              "solution": "<h3>Newton's law: dT/dt \u221d (T_avg - T_surr). First interval avg = 70, second = ~54.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "926eff57d4585ae27cc4306d"
+            },
+            "qid": "Q_CHE_0042",
+            "questionType": "scq",
+            "subject": "Chemistry",
+            "topic": "physical_chemistry",
+            "subtopic": "chemical_equilibrium",
+            "difficulty": 3,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Identify: The pH of 0.01 M HCl solution is:</span></h3><h3>(A) 1<br />(B) 2<br />(C) 3<br />(D) 4</h3>",
+              "solution": "<h3>pH = -log[H\u207a] = -log(0.01) = 2</h3>",
+              "answer": "B"
+            }
+          }
+        ],
+        "message": "Practice weak topics"
+      },
+      {
+        "step": 3,
+        "dost": "speedRace",
+        "reason": "Improve speed",
+        "questions": [
+          {
+            "_id": "e2a8a3c0ed16bfe16849ef30",
+            "qid": "Q_PHY_0028",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "reflection",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The critical angle for total internal reflection depends on:</span></h3><h3>(A) Angle of incidence<br />(B) Refractive index<br />(C) Wavelength only<br />(D) Intensity</h3>",
+              "solution": "<h3>sin(c) = 1/\u03bc. Critical angle depends on refractive index.</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": "e01fcd3fe22a4248ac9ed336",
+            "qid": "Q_PHY_0039",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The value of the expression 3\u00b2 + 4\u00b2 is ___</span></h3>",
+              "solution": "<h3>Answer: 25</h3>",
+              "answer": "25"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "099f4efbacea67c7d1afcc4f"
+            },
+            "qid": "Q_PHY_0030",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "optics",
+            "subtopic": "interference",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The SI unit of magnetic flux is:</span></h3><h3>(A) Tesla<br />(B) Weber<br />(C) Henry<br />(D) Gauss</h3>",
+              "solution": "<h3>Magnetic flux \u03a6 is measured in Weber (Wb).</h3>",
+              "answer": "B"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "96daeee6f529a279764017f2"
+            },
+            "qid": "Q_PHY_0015",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">Young's double slit experiment: if slit separation is halved, fringe width:</span></h3><h3>(A) Doubles<br />(B) Halves<br />(C) Remains same<br />(D) Quadruples</h3>",
+              "solution": "<h3>\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "bd39f917c10696489a30fd54"
+            },
+            "qid": "Q_PHY_0043",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "moment_of_inertia",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">A body cools from 80\u00b0C to 60\u00b0C in 5 min. By Newton's law, it cools to ~48\u00b0C in next 5 min if surrounding is at 20\u00b0C. The average temperature used is:</span></h3><h3>(A) 70\u00b0C and 54\u00b0C<br />(B) 80\u00b0C and 60\u00b0C<br />(C) 60\u00b0C and 48\u00b0C<br />(D) 50\u00b0C and 40\u00b0C</h3>",
+              "solution": "<h3>Newton's law: dT/dt \u221d (T_avg - T_surr). First interval avg = 70, second = ~54.</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": "931a4c4555e1db7e9e779f6b",
+            "qid": "Q_PHY_0049",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "laws_of_motion",
+            "subtopic": "newtons_laws",
+            "difficulty": 2,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">The total number of fundamental forces in nature is ___</span></h3>",
+              "solution": "<h3>Gravitational, electromagnetic, strong nuclear, weak nuclear = 4</h3>",
+              "answer": "4"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "791e8b2e376bd54661b85a99"
+            },
+            "qid": "Q_PHY_0089",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 1,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">For a system where The energy of a photon of frequency \u03bd is:</span></h3><h3>(A) h\u03bd<br />(B) h/\u03bd<br />(C) h\u03bd\u00b2<br />(D) h\u00b2\u03bd</h3>",
+              "solution": "<h3>E = h\u03bd (Planck's relation).</h3>",
+              "answer": "A"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "a4e2fe981b29ee11b922ce1e"
+            },
+            "qid": "Q_PHY_0046",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "rotational_mechanics",
+            "subtopic": "torque",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A body of mass 2 kg has KE of 25 J. Its speed in m/s is ___</span></h3>",
+              "solution": "<h3>KE = \u00bdmv\u00b2. 25 = \u00bd\u00d72\u00d7v\u00b2. v = 5 m/s</h3>",
+              "answer": "5"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "2b73a41ba5ef542e196161a9"
+            },
+            "qid": "Q_PHY_0053",
+            "questionType": "integerQuestion",
+            "subject": "Physics",
+            "topic": "kinematics",
+            "subtopic": "circular_motion",
+            "difficulty": 1,
+            "integerQuestion": {
+              "question": "<h3><span style=\"color:#000000\">A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___</span></h3>",
+              "solution": "<h3>E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ</h3>",
+              "answer": "20"
+            }
+          },
+          {
+            "_id": {
+              "$oid": "6e8b5359309cc6273931bdb2"
+            },
+            "qid": "Q_PHY_0020",
+            "questionType": "scq",
+            "subject": "Physics",
+            "topic": "heat_transfer",
+            "subtopic": "conduction",
+            "difficulty": 2,
+            "scq": {
+              "question": "<h3><span style=\"color:#000000\">The work done by centripetal force on a body moving in a circle is:</span></h3><h3>(A) Positive<br />(B) Negative<br />(C) Zero<br />(D) Depends on speed</h3>",
+              "solution": "<h3>Centripetal force is perpendicular to velocity, so W = 0.</h3>",
+              "answer": "C"
+            }
+          }
+        ],
+        "message": "Improve solving speed"
+      }
+    ]
+  }
+}
